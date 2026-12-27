@@ -6,7 +6,7 @@
 
 
 
-**The open-source toolkit for ML engineers to visualize, diff, and memory-profile neural network architectures.**
+**The opensource toolkit for ML engineers to visualize, diff, and memory-profile neural network architectures.**
 
 <br />
 
